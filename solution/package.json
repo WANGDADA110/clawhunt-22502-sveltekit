@@ -1,0 +1,1 @@
+{"devDependencies":{"@sveltejs/adapter-node":"5.2.12","@sveltejs/kit":"2.20.8","@sveltejs/vite-plugin-svelte":"5.0.3","svelte":"5.28.6","vite":"6.3.5"},"engines":{"node":">=18"},"name":"cross-device-board-solution","private":true,"scripts":{"build":"vite build","dev":"vite dev","preview":"node preview-server.mjs"},"type":"module","version":"1.0.0"}
